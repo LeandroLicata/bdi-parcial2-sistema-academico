@@ -1,8 +1,8 @@
 -- ============================================================
 -- BASE DE DATOS I - EXAMEN PARCIAL N° 2
 -- Sistema Académico del Instituto
--- Integrantes: Alvaro Núñez, Leandro Licata,
---              Federico Cabrera, Juan Benegas
+-- Integrantes: Gonzalo Tapia, Leandro Licata,
+--              Federico Cabrera, Gustavo Di Paola
 -- Motor: MySQL 8.0+
 --
 -- Script autocontenido: crea la base, la puebla con datos de
@@ -271,8 +271,8 @@ GROUP BY a.legajo, a.apellido, a.nombre, c.nombre, a.fecha_nac;
 -- ============================================================
 
 DROP USER IF EXISTS
-    'alvaro_nunez'@'localhost', 'leandro_licata'@'localhost',
-    'federico_cabrera'@'localhost', 'juan_benegas'@'localhost',
+    'gonzalo_tapia'@'localhost', 'leandro_licata'@'localhost',
+    'federico_cabrera'@'localhost', 'gustavo_di_paola'@'localhost',
     'consulta_publica'@'%', 'app_python'@'localhost';
 DROP ROLE IF EXISTS
     'rol_propietario', 'rol_administrativo', 'rol_docente',
@@ -303,23 +303,23 @@ GRANT SELECT ON sistema_academico.vw_oferta_academica   TO 'rol_directivo';
 -- Público (alumnos e ingresantes): permisos mínimos.
 GRANT SELECT ON sistema_academico.vw_oferta_academica TO 'rol_publico';
 
-CREATE USER 'alvaro_nunez'@'localhost'     IDENTIFIED BY 'BDI_Alvaro_2026!';
+CREATE USER 'gonzalo_tapia'@'localhost'    IDENTIFIED BY 'BDI_Gonzalo_2026!';
 CREATE USER 'leandro_licata'@'localhost'   IDENTIFIED BY 'BDI_Leandro_2026!';
 CREATE USER 'federico_cabrera'@'localhost' IDENTIFIED BY 'BDI_Federico_2026!';
-CREATE USER 'juan_benegas'@'localhost'     IDENTIFIED BY 'BDI_Juan_2026!';
+CREATE USER 'gustavo_di_paola'@'localhost' IDENTIFIED BY 'BDI_Gustavo_2026!';
 CREATE USER 'consulta_publica'@'%'         IDENTIFIED BY 'BDI_Publica_2026!';
 CREATE USER 'app_python'@'localhost'       IDENTIFIED BY 'BDI_App_2026!';
 
-GRANT 'rol_propietario'    TO 'alvaro_nunez'@'localhost';
+GRANT 'rol_propietario'    TO 'gonzalo_tapia'@'localhost';
 GRANT 'rol_administrativo' TO 'leandro_licata'@'localhost';
 GRANT 'rol_docente'        TO 'federico_cabrera'@'localhost';
-GRANT 'rol_directivo'      TO 'juan_benegas'@'localhost';
+GRANT 'rol_directivo'      TO 'gustavo_di_paola'@'localhost';
 GRANT 'rol_publico'        TO 'consulta_publica'@'%';
 GRANT 'rol_administrativo' TO 'app_python'@'localhost';
 
 SET DEFAULT ROLE ALL TO
-    'alvaro_nunez'@'localhost', 'leandro_licata'@'localhost',
-    'federico_cabrera'@'localhost', 'juan_benegas'@'localhost',
+    'gonzalo_tapia'@'localhost', 'leandro_licata'@'localhost',
+    'federico_cabrera'@'localhost', 'gustavo_di_paola'@'localhost',
     'consulta_publica'@'%', 'app_python'@'localhost';
 
 -- ============================================================
