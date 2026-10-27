@@ -4,7 +4,7 @@ Base de datos para administrar alumnos, docentes, carreras, materias, períodos 
 
 **Instituto Superior Manuel Belgrano** · Tecnicatura Superior en Desarrollo de Software · 1.º año, sede Godoy Cruz · Ciclo lectivo 2026
 **Docente:** Juan Caballero Gallar
-**Integrantes:** Alvaro Núñez, Leandro Licata, Federico Cabrera, Juan Benegas
+**Integrantes:** Leandro Licata, Federico Cabrera, Gonzalo Tapia, Gustavo Di Paola
 
 ## Contenido
 
