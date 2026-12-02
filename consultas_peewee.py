@@ -5,20 +5,24 @@ Sistema Académico del Instituto
 Las 4 consultas básicas (INSERT, SELECT, UPDATE, DELETE) con el ORM
 peewee sobre 2 tablas interrelacionadas: ALUMNO (1) --- (N) INSCRIPCION.
 
-Requisitos:  pip install peewee pymysql tabulate
+Requisitos:  pip install peewee pymysql tabulate python-dotenv
 Antes de ejecutar, correr sistema_academico.sql en MySQL (crea y puebla
-la base y el usuario app_python). La conexión se puede cambiar con las
-variables de entorno DB_HOST, DB_PORT, DB_USER y DB_PASSWORD.
+la base y el usuario app_python). La conexión se configura en el archivo
+.env (DB_HOST, DB_PORT, DB_USER y DB_PASSWORD); si falta alguna variable
+se usan los valores por defecto (localhost:3306, usuario app_python).
 """
 
 import os
 from datetime import date
 from decimal import Decimal
 
+from dotenv import load_dotenv
 from peewee import (MySQLDatabase, Model, AutoField, CharField, DateField,
                     DecimalField, ForeignKeyField, IntegerField, IntegrityError,
                     JOIN, fn)
 from tabulate import tabulate
+
+load_dotenv()  # carga las variables del archivo .env en os.environ
 
 db = MySQLDatabase(
     "sistema_academico",

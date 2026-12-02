@@ -23,11 +23,11 @@ Requisitos: MySQL 8.0 y Python 3.10 o superior.
 2. Instalar las dependencias y correr el programa:
 
    ```bash
-   pip install peewee pymysql tabulate
+   pip install peewee pymysql tabulate python-dotenv
    python consultas_peewee.py
    ```
 
-   Por defecto se conecta a `localhost:3306` con el usuario `app_python`. Se puede cambiar con las variables de entorno `DB_HOST`, `DB_PORT`, `DB_USER` y `DB_PASSWORD`. El programa da de alta un alumno de prueba y al final lo borra, así que se puede ejecutar varias veces.
+   Por defecto se conecta a `localhost:3306` con el usuario `app_python`. Para cambiarlo, editar el archivo `.env` (variables `DB_HOST`, `DB_PORT`, `DB_USER` y `DB_PASSWORD`; hay un modelo en `.env.example`). El `.env` no se sube al repositorio. El programa da de alta un alumno de prueba y al final lo borra, así que se puede ejecutar varias veces.
 
 ## Modelo lógico
 
